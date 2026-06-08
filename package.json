@@ -1,0 +1,25 @@
+{
+  "name": "e14-forensic-engine",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "jest --testEnvironment node",
+    "test:verbose": "jest --testEnvironment node --verbose"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.39.0",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "babel-jest": "^29.7.0",
+    "@babel/core": "^7.23.0",
+    "@babel/preset-env": "^7.23.0"
+  },
+  "jest": {
+    "transform": {
+      "^.+\\.js$": "babel-jest"
+    },
+    "testEnvironment": "node",
+    "testTimeout": 30000
+  }
+}
